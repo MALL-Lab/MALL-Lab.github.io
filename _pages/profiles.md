@@ -86,6 +86,8 @@ profiles:
       <p>Research Lab 4.1 (FIC)</p>
       <p>Elviña Campus, s/n</p>
       <p>15071 A Coruña, Spain</p>
+    social:
+      orcid: "https://orcid.org/0009-0000-0779-223X"
   - align: right
     image: about/smartin_pic.jpg
     content: about_smartin.md

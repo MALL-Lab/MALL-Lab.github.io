@@ -86,6 +86,22 @@ nav_order: 4
     </div>
   </div>
 
+  <div class="sw-card">
+    <div class="sw-head">
+      <div class="sw-title"><i class="ti ti-brand-github" aria-hidden="true"></i>GRN-limits_paper</div>
+      <span class="sw-chip lang-py">Python</span>
+    </div>
+    <p class="sw-desc">Code and results testing whether inferred gene regulatory networks and perturbation transfer predict the effect of a transcription factor knockout.</p>
+    <div class="sw-footer">
+      <span class="sw-footer-left">Research Square, 2026</span>
+      <div class="sw-footer-right">
+        <a class="sw-link" href="https://github.com/MALL-Lab/GRN-limits_paper" target="_blank" rel="noopener">GitHub <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+        <a class="sw-link" href="https://doi.org/10.21203/rs.3.rs-11961451/v1" target="_blank" rel="noopener">Preprint <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+        <a class="sw-link" href="https://doi.org/10.5281/zenodo.24715329" target="_blank" rel="noopener">Zenodo <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+
 </div>
 
 <p class="sw-section-label">Project code and tooling</p>
@@ -100,8 +116,9 @@ nav_order: 4
     <div class="sw-footer">
       <span class="sw-footer-left">PID2024-162441OA-I00 · bioRxiv 2026</span>
       <div class="sw-footer-right">
-        <a class="sw-link" href="https://github.com/MALL-Lab/PRECISION" target="_blank" rel="noopener">GitHub <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+        <a class="sw-link" href="https://github.com/MALL-Lab/PRECISION_paper" target="_blank" rel="noopener">GitHub <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
         <a class="sw-link" href="https://doi.org/10.64898/2026.09.08.750045" target="_blank" rel="noopener">Preprint <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+        <a class="sw-link" href="https://doi.org/10.5281/zenodo.22657695" target="_blank" rel="noopener">Zenodo <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
       </div>
     </div>
   </div>

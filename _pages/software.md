@@ -70,6 +70,22 @@ nav_order: 4
     </div>
   </div>
 
+  <div class="sw-card">
+    <div class="sw-head">
+      <div class="sw-title"><i class="ti ti-brand-github" aria-hidden="true"></i>TNBC19_paper</div>
+      <span class="sw-chip lang-r">R</span>
+    </div>
+    <p class="sw-desc">Reproducible code for TNBC-19, a 19-gene transcriptomic signature of overall survival in triple-negative breast cancer.</p>
+    <div class="sw-footer">
+      <span class="sw-footer-left">medRxiv, 2026</span>
+      <div class="sw-footer-right">
+        <a class="sw-link" href="https://github.com/MALL-Lab/TNBC19_paper" target="_blank" rel="noopener">GitHub <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+        <a class="sw-link" href="https://doi.org/10.64898/2026.11.30.26369311" target="_blank" rel="noopener">Preprint <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+        <a class="sw-link" href="https://doi.org/10.5281/zenodo.24585448" target="_blank" rel="noopener">Zenodo <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+
 </div>
 
 <p class="sw-section-label">Project code and tooling</p>

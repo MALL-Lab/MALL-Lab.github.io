@@ -111,7 +111,7 @@ ninja.data = [{
           section: "News",},{id: "news-new-preprint-on-research-square-neither-network-inference-nor-perturbation-transfer-predicts-the-specific-effect-of-a-transcription-factor-knockout-code-and-results-at-mall-lab-grn-limits-paper-archived-on-zenodo",
           title: 'New preprint on Research Square: Neither network inference nor perturbation transfer predicts the...',
           description: "",
-          section: "News",},{id: "news-we-released-mallomics-an-r-package-that-prepares-the-r-environment-the-report-template-and-the-practical-data-for-our-omics-courses-xdom-and-meab-at-the-university-of-a-coruña-it-installs-with-binaries-for-windows-macos-and-linux-from-the-new-mall-lab-r-universe-more-on-our-teaching-page",
+          section: "News",},{id: "news-we-released-mallomics-an-r-package-that-prepares-the-r-environment-the-report-template-and-the-practical-data-for-our-omics-courses-xdom-and-meab-at-the-university-of-a-coruña-it-is-distributed-through-the-new-mall-lab-r-universe-which-builds-binaries-for-windows-macos-and-linux-more-on-our-teaching-page",
           title: 'We released mallomics, an R package that prepares the R environment, the report...',
           description: "",
           section: "News",},{id: "projects-precision",

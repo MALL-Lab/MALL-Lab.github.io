@@ -138,3 +138,24 @@ nav_order: 4
   </div>
 
 </div>
+
+<p class="sw-section-label">Teaching</p>
+<div class="sw-grid">
+
+  <div class="sw-card">
+    <div class="sw-head">
+      <div class="sw-title"><i class="ti ti-package" aria-hidden="true"></i>mallomics</div>
+      <span class="sw-chip lang-r">R</span>
+    </div>
+    <p class="sw-desc">R package that prepares the environment, the report template and the practical data for our omics courses XDOM and MEAB, distributed through the MALL Lab r-universe.</p>
+    <div class="sw-footer">
+      <span class="sw-footer-left">XDOM · MEAB</span>
+      <div class="sw-footer-right">
+        <a class="sw-link" href="https://github.com/MALL-Lab/mallomics" target="_blank" rel="noopener">GitHub <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+        <a class="sw-link" href="https://mall-lab.r-universe.dev/mallomics" target="_blank" rel="noopener">Docs <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+        <a class="sw-link" href="{{ '/teaching/' | relative_url }}">Teaching</a>
+      </div>
+    </div>
+  </div>
+
+</div>

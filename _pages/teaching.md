@@ -68,12 +68,3 @@ nav_order: 6
   </div>
 
 </div>
-
-<p class="sw-section-label">Installing mallomics</p>
-
-```r
-install.packages("mallomics",
-                 repos = c("https://mall-lab.r-universe.dev", "https://cloud.r-project.org"))
-```
-
-mallomics contains no analysis functions. The analysis is what students learn and what is assessed, so the package only prepares the environment, the report template and the data. It is developed by Carlos Fernandez-Lozano (maintainer) and Diego Fernández-Edreira.

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-We released [mallomics](https://github.com/MALL-Lab/mallomics), an R package that prepares the R environment, the report template and the practical data for our omics courses XDOM and MEAB at the University of A Coruña. It installs with binaries for Windows, macOS and Linux from the new [MALL Lab r-universe](https://mall-lab.r-universe.dev). More on our [Teaching](/teaching/) page.
+We released [mallomics](https://github.com/MALL-Lab/mallomics), an R package that prepares the R environment, the report template and the practical data for our omics courses XDOM and MEAB at the University of A Coruña. It is distributed through the new [MALL Lab r-universe](https://mall-lab.r-universe.dev), which builds binaries for Windows, macOS and Linux. More on our [Teaching](/teaching/) page.

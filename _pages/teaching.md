@@ -42,7 +42,7 @@ nav_order: 6
       <div class="sw-title"><i class="ti ti-package" aria-hidden="true"></i>mallomics</div>
       <span class="sw-chip lang-r">R</span>
     </div>
-    <p class="sw-desc">Sets up the R environment for XDOM and MEAB. It installs and checks the packages of each practical at the course versions (R 4.5.2 and Bioconductor 3.22), provides a shared R Markdown template for reproducible reports and downloads the practical datasets after verifying their SHA-256 checksums.</p>
+    <p class="sw-desc">Sets up the R environment for XDOM and MEAB. It installs and checks the packages of each practical at the course versions (R 4.6.2 and Bioconductor 3.24), provides a shared R Markdown template for reproducible reports and downloads the practical datasets after verifying their SHA-256 checksums.</p>
     <div class="sw-footer">
       <span class="sw-footer-left">MIT licence</span>
       <div class="sw-footer-right">

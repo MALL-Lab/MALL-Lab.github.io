@@ -66,7 +66,7 @@ This is the content of the main page (`/`). The free text below the `---` frontm
 layout: about
 title: About
 permalink: /
-subtitle: University of A Coruña - CITIC
+subtitle: Universidade da Coruña - Facultade de Informática - Centro Interdisciplinar de Química e Bioloxía (CICA)
 selected_papers: true  # shows publications marked as selected
 announcements:
   enabled: true         # shows the news block
@@ -298,7 +298,7 @@ This file controls global settings. Fields most likely to need updating:
 
 ```yaml
 title: Machine Learning in Life Sciences Laboratory
-subtitle: University of A Coruña - CITIC
+subtitle: Universidade da Coruña - Facultade de Informática - Centro Interdisciplinar de Química e Bioloxía (CICA)
 keywords: computational biology, cancer, machine learning, ...
 ```
 

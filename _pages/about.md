@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: '<a href="https://www.udc.gal/" target="_blank" rel="noopener">Universidade da Coruña</a> - <a href="https://fic.udc.es/" target="_blank" rel="noopener">Facultade de Informática</a>'
+subtitle: '<a href="https://www.udc.gal/" target="_blank" rel="noopener">Universidade da Coruña</a> - <a href="https://fic.udc.es/" target="_blank" rel="noopener">Facultade de Informática</a> - <a href="https://cica.udc.gal/" target="_blank" rel="noopener">Centro Interdisciplinar de Química e Bioloxía (CICA)</a>'
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 announcements:

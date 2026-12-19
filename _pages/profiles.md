@@ -94,7 +94,7 @@ profiles:
     image_circular: false # crops the image to make it circular
     more_info: >
       <p>CICA</p>
-      <p>Elviña Campus,</p>
+      <p>Elviña Campus</p>
       <p>15008 A Coruña, Spain</p>
 ---
 
